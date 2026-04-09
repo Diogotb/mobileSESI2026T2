@@ -3,6 +3,7 @@
 
 
 import 'package:flutter/material.dart';
+import 'package:intro_interacao/widgets/bnb.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -36,6 +37,7 @@ class HomePage extends StatelessWidget {
             ],
           ),
         ),),
+      bottomNavigationBar: Bnb(context),
     );
   }
 }
