@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:sa_petshop_sqlite/database/database_helper.dart';
 import 'package:sa_petshop_sqlite/model/consulta_model.dart';
 import 'package:sa_petshop_sqlite/model/pet_model.dart';
+import 'package:sa_petshop_sqlite/screen/add_consulta_screen.dart';
 
 class PetDetailScreen extends StatefulWidget {
   final Pet pet;// sera importado da tela anterior o obj PET
@@ -23,6 +24,7 @@ class _PetDetailScreenState extends State<PetDetailScreen> {
           Divider(),
           Padding(padding: EdgeInsets.all(8), child: Text("Histórico de Consultas", style: TextStyle(fontWeight: FontWeight.bold))),
           Expanded(
+            //lista com os serviços deste pet
             child: FutureBuilder<List<Consulta>>(
               future: DatabaseHelper().getConsultasPorPet(widget.pet.id!),
               builder: (context, snapshot) {
@@ -43,6 +45,7 @@ class _PetDetailScreenState extends State<PetDetailScreen> {
           )
         ],
       ),
+      //botão para criar novo serviço para o pet
       floatingActionButton: FloatingActionButton.extended(
         label: Text("Agendar"),
         icon: Icon(Icons.add_task),

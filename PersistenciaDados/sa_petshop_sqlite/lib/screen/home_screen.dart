@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:sa_petshop_sqlite/controller/pet_controller.dart';
 import 'package:sa_petshop_sqlite/model/pet_model.dart';
+import 'package:sa_petshop_sqlite/screen/add_pet_screen.dart';
+import 'package:sa_petshop_sqlite/screen/pet_detail_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -29,6 +31,7 @@ class _HomeScreenState extends State<HomeScreen> {
               leading: Icon(Icons.pets),
               title: Text(pets[i].nome),
               subtitle: Text(pets[i].raca),
+              // ao clicar abre a tela de detalhe do pet0
               onTap: () => Navigator.push(context, 
                 MaterialPageRoute(builder: (c) => PetDetailScreen(pet: pets[i]))).then((value) => setState(() {})),
             ),
