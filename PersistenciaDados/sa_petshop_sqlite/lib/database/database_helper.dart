@@ -45,7 +45,7 @@ class DatabaseHelper {
           tipoServico TEXT, 
           dataHora TEXT, 
           observacoes TEXT,
-          FOREIGN KEY(petId) REFERENCES pets(id) ON DELETE CASCADE)''');
+          FOREIGN KEY(petId) REFERENCES pets(id) ON DELETE CASCADE)'''); //data sera armazenada em yyyy-mm-ddHH:mm
       },
       onConfigure: (db) async => await db.execute("PRAGMA foreign_keys = ON"), //delete on CASCADE
     );

@@ -63,7 +63,7 @@ class _AddConsultaScreenState extends State<AddConsultaScreen> {
         _selectedDate.day,
         _selectedTime.hour,
         _selectedTime.minute
-      );
+      ); //2026-06-18 09:50
 
       final newConsulta = Consulta(
         petId: widget.pet.id!,
