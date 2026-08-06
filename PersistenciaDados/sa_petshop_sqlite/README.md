@@ -90,6 +90,7 @@ Demonstra as entidades do sistema, seus atributos, métodos e o relacionamento e
 
 ```mermaid
 classDiagram
+
     class Pet{
         +int id
         +String nome
@@ -118,7 +119,7 @@ classDiagram
 
     Ilustra o fluxo que o usuário percorre, para realizar uma atividade no software
 
-    ```mermaid
+```mermaid
 
 graph TD
     A([Início: Tela de Detalhes do Pet]) --> B[Clicar em 'Agendar Consulta']
